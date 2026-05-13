@@ -1,0 +1,10 @@
+{
+  "name": "MT Black Workout OS",
+  "short_name": "Workout OS",
+  "description": "Personal gym workout tracker with Gym Mode, PRs, history, templates, and body weight tracking.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": []
+}
