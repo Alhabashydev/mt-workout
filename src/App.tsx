@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ChangeEvent, ReactNode, useEffect, useMemo, useRef, useState } from 'react';
 import { createDefaultTemplate, defaultSettings, uid } from './data/defaultPlan';
@@ -753,6 +754,7 @@ function App() {
       <ConfirmModal confirm={confirm} onClose={() => setConfirm(null)} />
       <ExerciseDetailModal exerciseName={selectedExercise} sessions={sessions} activeTemplate={activeTemplate} onClose={() => setSelectedExercise(null)} historyFilter={historyFilter} />
       <ToastStack toasts={toasts} />
+      <Analytics />
     </div>
   );
 }
